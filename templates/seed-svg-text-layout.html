@@ -1,0 +1,37 @@
+<!-- 微信公众号纯 SVG 排版模板（深色科技风） -->
+<!-- 适用于：文字+图形混合排版，不依赖外部图片 -->
+<svg width="100%" viewbox="0 0 1080 1400" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="1080" height="1400" fill="#0a0a0a"/>
+  <!-- 装饰光晕 -->
+  <circle cx="800" cy="200" r="300" fill="#667eea" opacity="0.06"/>
+  <!-- 章节号 -->
+  <text x="80" y="120" fill="#667eea" font-size="120" font-weight="bold"
+        font-family="Georgia, serif" opacity="0.15">{01}</text>
+  <!-- 标题 -->
+  <text x="80" y="260" fill="#ffffff" font-size="48" font-weight="bold"
+        font-family="-apple-system, PingFang SC, sans-serif">{标题}</text>
+  <!-- 副标题 -->
+  <text x="80" y="320" fill="rgba(255,255,255,0.4)" font-size="24"
+        font-family="-apple-system, PingFang SC, sans-serif">{English Subtitle}</text>
+  <!-- 分割线 -->
+  <rect x="80" y="380" width="920" height="1" fill="rgba(255,255,255,0.1)"/>
+  <!-- 正文行 -->
+  <text x="80" y="450" fill="rgba(255,255,255,0.8)" font-size="28"
+        font-family="-apple-system, PingFang SC, sans-serif">{正文第一行}</text>
+  <text x="80" y="500" fill="rgba(255,255,255,0.8)" font-size="28"
+        font-family="-apple-system, PingFang SC, sans-serif">{正文第二行}</text>
+  <!-- 数据卡片 -->
+  <rect x="80" y="640" width="440" height="160" rx="16"
+        fill="rgba(102,126,234,0.15)" stroke="rgba(102,126,234,0.3)" stroke-width="1"/>
+  <text x="120" y="710" fill="#667eea" font-size="44" font-weight="bold"
+        font-family="Georgia, serif">{数据}</text>
+  <text x="120" y="765" fill="rgba(255,255,255,0.5)" font-size="20"
+        font-family="-apple-system, PingFang SC, sans-serif">{说明文字}</text>
+  <!-- 整页点击消失 -->
+  <rect width="1080" height="1400" fill="transparent" opacity="0">
+    <set attributename="visibility" to="hidden" begin="click+1s" fill="freeze" restart="never"/>
+    <animate attributename="opacity" from="1" to="0" begin="click" dur="0.5s"
+             fill="freeze" restart="never"/>
+  </rect>
+</svg>
